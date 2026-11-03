@@ -1,0 +1,2 @@
+Arquivo de teste do Trabalho 3: "df testes/arquivo.txt" mostra o
+sistema de arquivos onde ele está (coluna "Mounted on").
